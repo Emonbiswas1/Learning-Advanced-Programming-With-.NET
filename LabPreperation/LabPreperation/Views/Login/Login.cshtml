@@ -1,0 +1,17 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<h1>Welcome to the Login Page</h1>
+<form action="" method="post">
+    <input type="text" name="Username" placeholder="Username" required /> <br /><br />
+    <input type="password" name="password" placeholder="Password" required /> <br /><br />
+    <input type="Submit" value="Submit" />
+
+</form>
+<h3>Do not have an account! <span><a href="/registration">Register</a></span></h3>
+    
+Login info :
+@ViewBag.Username;
+@ViewBag.Password;

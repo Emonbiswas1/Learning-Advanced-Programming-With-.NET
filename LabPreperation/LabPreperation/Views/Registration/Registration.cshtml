@@ -1,0 +1,91 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model LabPreperation.Models.Registration
+<h2>Welcome to the Registration Page!</h2> <br />
+
+@{
+    bool CheckGender(string cg)
+    {
+        if(Model.Gender==cg)
+        {
+            return true;
+        }
+        return false;
+    }
+    bool CheckProfession(string cf)
+    {
+        if(Model.Profession==cf)
+        {
+            return true;
+        }
+        return false;
+    }
+    bool CheckHobbies(string ch)
+    {
+        if (Model.Hobbies != null)
+        {
+            foreach (var h in Model.Hobbies)
+            {
+
+                if (h == ch) return true;
+            }
+        }
+        return false;
+    }
+}
+@Html.ValidationSummary()
+
+
+<form action="" method="post">
+    <input type="text" name="Name" value="@Model.Name" placeholder="Name" class="form-control" />
+    <span class="text-danger">@Html.ValidationMessage("Name")</span> <br />
+
+    <input type="text" name="Uname" value="@Model.Uname" placeholder="User Name" class="form-control" />
+    <span class="text-danger">@Html.ValidationMessage("Uname")</span> <br />
+
+    <input type="email" name="Email" value="@Model.Email" placeholder="Email" class="form-control" />
+    <span class="text-danger">@Html.ValidationMessage("Email")</span> <br />
+
+    <input type="password" name="Password" value="@Model.Password" placeholder="Password" class="form-control" />
+    <span class="text-danger">@Html.ValidationMessage("Password")</span> <br />
+
+    <input type="password" name="ConfirmPassword" value="@Model.ConfirmPassword" placeholder="Confirm Password" class="form-control" />
+    <span class="text-danger">@Html.ValidationMessage("ConfirmPassword")</span> <br />
+
+    Gender:
+    <input type="radio" name="Gender" checked="@CheckGender("Male")" value="Male" /> Male
+    <input type="radio" name="Gender" checked="@CheckGender("Female")" value="Female" /> Female
+    <input type="radio" name="Gender" checked="@CheckGender("Others")" value="Others" /> Others
+    <br />
+    <br />
+    Profession:
+    <select name="Profession">
+        <option disabled selected>---Select---</option>
+        <option selected="@CheckProfession("Student")">Student</option>
+        <option selected="@CheckProfession("Teacher")">Teacher</option>
+        <option selected="@CheckProfession("Business")">Business</option>
+        <option selected="@CheckProfession("Pilot")">Pilot</option>
+        
+    </select>
+    <br />
+    <br />
+    Hobbies:
+    <input type="checkbox" checked="@CheckHobbies("Sports")" name="Hobbies[]" value="Sports" /> Sports
+    <input type="checkbox" checked="@CheckHobbies("Online Games")" name="Hobbies[]" value="Online Games" /> Online Games
+    <input type="checkbox" checked="@CheckHobbies("Learning")" name="Hobbies[]" value="Learning" /> Learning
+    <input type="checkbox" checked="@CheckHobbies("Music")" name="Hobbies[]" value="Music" /> Music <br />
+    <input type="checkbox" checked="@CheckHobbies("Movie")" name="Hobbies[]" value="Movie" /> Movie
+    <input type="checkbox" checked="@CheckHobbies("Travelling")" name="Hobbies[]" value="Travelling" /> Travelling
+    <input type="checkbox" checked="@CheckHobbies("Gardening")" name="Hobbies[]" value="Gardening" /> Gardening
+    <br />
+    <br />
+    <input type="number" value="@Model.Roll" placeholder="Roll" name="Roll" class="form-control" />
+    <span class="text-danger">@Html.ValidationMessage("Roll")</span> <br />
+    <input type="submit" value="Register" />
+
+</form>
+
+

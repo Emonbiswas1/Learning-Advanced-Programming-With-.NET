@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\LabTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C29863A-C2E7-43A5-8633-B9BFCDAA05B0}|LabTask\\LabTask.csproj|d:\\11th semester\\advanced programming with .net\\labtask\\labtask\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C29863A-C2E7-43A5-8633-B9BFCDAA05B0}|LabTask\\LabTask.csproj|solutionrelative:labtask\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C29863A-C2E7-43A5-8633-B9BFCDAA05B0}|LabTask\\LabTask.csproj|d:\\11th semester\\advanced programming with .net\\labtask\\labtask\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C29863A-C2E7-43A5-8633-B9BFCDAA05B0}|LabTask\\LabTask.csproj|solutionrelative:labtask\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C29863A-C2E7-43A5-8633-B9BFCDAA05B0}|LabTask\\LabTask.csproj|d:\\11th semester\\advanced programming with .net\\labtask\\labtask\\views\\patient\\patient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C29863A-C2E7-43A5-8633-B9BFCDAA05B0}|LabTask\\LabTask.csproj|solutionrelative:labtask\\views\\patient\\patient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C29863A-C2E7-43A5-8633-B9BFCDAA05B0}|LabTask\\LabTask.csproj|d:\\11th semester\\advanced programming with .net\\labtask\\labtask\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C29863A-C2E7-43A5-8633-B9BFCDAA05B0}|LabTask\\LabTask.csproj|solutionrelative:labtask\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\LabTask\\LabTask\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LabTask\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\LabTask\\LabTask\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LabTask\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-28T07:26:37.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Patient.cshtml",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\LabTask\\LabTask\\Views\\Patient\\Patient.cshtml",
+              "RelativeDocumentMoniker": "LabTask\\Views\\Patient\\Patient.cshtml",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\LabTask\\LabTask\\Views\\Patient\\Patient.cshtml",
+              "RelativeToolTip": "LabTask\\Views\\Patient\\Patient.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-28T07:14:17.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\LabTask\\LabTask\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "LabTask\\Models\\Patient.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\LabTask\\LabTask\\Models\\Patient.cs",
+              "RelativeToolTip": "LabTask\\Models\\Patient.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T07:05:31.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\LabTask\\LabTask\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "LabTask\\Controllers\\PatientController.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\LabTask\\LabTask\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "LabTask\\Controllers\\PatientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T07:04:38.8Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

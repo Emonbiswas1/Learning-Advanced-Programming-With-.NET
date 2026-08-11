@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\ApiCrud\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{621D3134-EA63-42F4-A8E5-71676C7C9AF3}|ApiCrud\\ApiCrud.csproj|d:\\11th semester\\advanced programming with .net\\apicrud\\apicrud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{621D3134-EA63-42F4-A8E5-71676C7C9AF3}|ApiCrud\\ApiCrud.csproj|solutionrelative:apicrud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\ApiCrud\\ApiCrud\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiCrud\\appsettings.json",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\ApiCrud\\ApiCrud\\appsettings.json",
+              "RelativeToolTip": "ApiCrud\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-06T07:36:07.395Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

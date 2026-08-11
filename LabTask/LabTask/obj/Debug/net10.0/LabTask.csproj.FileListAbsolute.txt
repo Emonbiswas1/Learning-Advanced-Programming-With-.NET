@@ -1,0 +1,8 @@
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\LabTask\LabTask\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\LabTask\LabTask\obj\Debug\net10.0\LabTask.GeneratedMSBuildEditorConfig.editorconfig
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\LabTask\LabTask\obj\Debug\net10.0\LabTask.AssemblyInfoInputs.cache
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\LabTask\LabTask\obj\Debug\net10.0\LabTask.AssemblyInfo.cs
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\LabTask\LabTask\obj\Debug\net10.0\LabTask.csproj.CoreCompileInputs.cache
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\LabTask\LabTask\obj\Debug\net10.0\LabTask.MvcApplicationPartsAssemblyInfo.cache
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\LabTask\LabTask\obj\Debug\net10.0\LabTask.RazorAssemblyInfo.cache
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\LabTask\LabTask\obj\Debug\net10.0\LabTask.RazorAssemblyInfo.cs

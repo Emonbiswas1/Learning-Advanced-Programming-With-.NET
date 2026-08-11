@@ -1,0 +1,6 @@
+@FinalLabTask_HostAddress = http://localhost:5005
+
+GET {{FinalLabTask_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
