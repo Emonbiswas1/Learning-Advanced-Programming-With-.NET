@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AutomapperPractice")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8edd44211048e757d5013ea7f447a91905189b4f")]
 [assembly: System.Reflection.AssemblyProductAttribute("AutomapperPractice")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AutomapperPractice")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

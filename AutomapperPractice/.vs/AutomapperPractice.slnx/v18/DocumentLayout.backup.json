@@ -1,12 +1,258 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\AutomapperPractice\\",
-  "Documents": [],
+  "WorkspaceRootPath": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|d:\\11th semester\\advanced programming with .net\\learning asp.net\\automapperpractice\\automapperpractice\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|solutionrelative:automapperpractice\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|d:\\11th semester\\advanced programming with .net\\learning asp.net\\automapperpractice\\automapperpractice\\models\\departmentinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|solutionrelative:automapperpractice\\models\\departmentinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|d:\\11th semester\\advanced programming with .net\\learning asp.net\\automapperpractice\\automapperpractice\\mappingconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|solutionrelative:automapperpractice\\mappingconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|d:\\11th semester\\advanced programming with .net\\learning asp.net\\automapperpractice\\automapperpractice\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|solutionrelative:automapperpractice\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|d:\\11th semester\\advanced programming with .net\\learning asp.net\\automapperpractice\\automapperpractice\\models\\departmentcoursemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|solutionrelative:automapperpractice\\models\\departmentcoursemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|d:\\11th semester\\advanced programming with .net\\learning asp.net\\automapperpractice\\automapperpractice\\models\\departmentstudentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|solutionrelative:automapperpractice\\models\\departmentstudentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|d:\\11th semester\\advanced programming with .net\\learning asp.net\\automapperpractice\\automapperpractice\\models\\studentinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|solutionrelative:automapperpractice\\models\\studentinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|d:\\11th semester\\advanced programming with .net\\learning asp.net\\automapperpractice\\automapperpractice\\ef\\tables\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|solutionrelative:automapperpractice\\ef\\tables\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|d:\\11th semester\\advanced programming with .net\\learning asp.net\\automapperpractice\\automapperpractice\\models\\coursemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|solutionrelative:automapperpractice\\models\\coursemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|d:\\11th semester\\advanced programming with .net\\learning asp.net\\automapperpractice\\automapperpractice\\ef\\tables\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|solutionrelative:automapperpractice\\ef\\tables\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|d:\\11th semester\\advanced programming with .net\\learning asp.net\\automapperpractice\\automapperpractice\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|solutionrelative:automapperpractice\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|d:\\11th semester\\advanced programming with .net\\learning asp.net\\automapperpractice\\automapperpractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|solutionrelative:automapperpractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|d:\\11th semester\\advanced programming with .net\\learning asp.net\\automapperpractice\\automapperpractice\\automapperpractice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|solutionrelative:automapperpractice\\automapperpractice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|d:\\11th semester\\advanced programming with .net\\learning asp.net\\automapperpractice\\automapperpractice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1939B96F-7DE5-4AF5-FD52-4D4DC9BD3660}|AutomapperPractice\\AutomapperPractice.csproj|solutionrelative:automapperpractice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DepartmentInfoModel.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Models\\DepartmentInfoModel.cs",
+              "RelativeDocumentMoniker": "AutomapperPractice\\Models\\DepartmentInfoModel.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Models\\DepartmentInfoModel.cs",
+              "RelativeToolTip": "AutomapperPractice\\Models\\DepartmentInfoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T17:44:10.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MappingConfiguration.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\MappingConfiguration.cs",
+              "RelativeDocumentMoniker": "AutomapperPractice\\MappingConfiguration.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\MappingConfiguration.cs",
+              "RelativeToolTip": "AutomapperPractice\\MappingConfiguration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwBcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T12:05:50.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DepartmentStudentModel.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Models\\DepartmentStudentModel.cs",
+              "RelativeDocumentMoniker": "AutomapperPractice\\Models\\DepartmentStudentModel.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Models\\DepartmentStudentModel.cs",
+              "RelativeToolTip": "AutomapperPractice\\Models\\DepartmentStudentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T15:09:54.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "AutomapperPractice\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "AutomapperPractice\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAA4wCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T13:08:49.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "AutomapperPractice\\Controllers\\DepartmentController.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "AutomapperPractice\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAA+wEEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T11:56:40.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DepartmentCourseModel.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Models\\DepartmentCourseModel.cs",
+              "RelativeDocumentMoniker": "AutomapperPractice\\Models\\DepartmentCourseModel.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Models\\DepartmentCourseModel.cs",
+              "RelativeToolTip": "AutomapperPractice\\Models\\DepartmentCourseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T16:25:56.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentInfoModel.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Models\\StudentInfoModel.cs",
+              "RelativeDocumentMoniker": "AutomapperPractice\\Models\\StudentInfoModel.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Models\\StudentInfoModel.cs",
+              "RelativeToolTip": "AutomapperPractice\\Models\\StudentInfoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T16:38:45.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\EF\\Tables\\Student.cs",
+              "RelativeDocumentMoniker": "AutomapperPractice\\EF\\Tables\\Student.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\EF\\Tables\\Student.cs",
+              "RelativeToolTip": "AutomapperPractice\\EF\\Tables\\Student.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T13:12:09.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CourseModel.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Models\\CourseModel.cs",
+              "RelativeDocumentMoniker": "AutomapperPractice\\Models\\CourseModel.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Models\\CourseModel.cs",
+              "RelativeToolTip": "AutomapperPractice\\Models\\CourseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T16:28:01.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\EF\\Tables\\Course.cs",
+              "RelativeDocumentMoniker": "AutomapperPractice\\EF\\Tables\\Course.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\EF\\Tables\\Course.cs",
+              "RelativeToolTip": "AutomapperPractice\\EF\\Tables\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T16:28:06.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentModel.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Models\\StudentModel.cs",
+              "RelativeDocumentMoniker": "AutomapperPractice\\Models\\StudentModel.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Models\\StudentModel.cs",
+              "RelativeToolTip": "AutomapperPractice\\Models\\StudentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T13:12:04.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Program.cs",
+              "RelativeDocumentMoniker": "AutomapperPractice\\Program.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\Program.cs",
+              "RelativeToolTip": "AutomapperPractice\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T11:53:36.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AutomapperPractice",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\AutomapperPractice.csproj",
+              "RelativeDocumentMoniker": "AutomapperPractice\\AutomapperPractice.csproj",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\AutomapperPractice.csproj",
+              "RelativeToolTip": "AutomapperPractice\\AutomapperPractice.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-14T11:58:54.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\appsettings.json",
+              "RelativeDocumentMoniker": "AutomapperPractice\\appsettings.json",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\appsettings.json",
+              "RelativeToolTip": "AutomapperPractice\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-11T17:34:27.759Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

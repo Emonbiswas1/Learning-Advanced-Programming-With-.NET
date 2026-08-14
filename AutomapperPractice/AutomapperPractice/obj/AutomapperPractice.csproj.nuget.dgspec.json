@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\AutomapperPractice\\AutomapperPractice\\AutomapperPractice.csproj": {}
+    "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\AutomapperPractice.csproj": {}
   },
   "projects": {
-    "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\AutomapperPractice\\AutomapperPractice\\AutomapperPractice.csproj": {
+    "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\AutomapperPractice.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\AutomapperPractice\\AutomapperPractice\\AutomapperPractice.csproj",
+        "projectUniqueName": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\AutomapperPractice.csproj",
         "projectName": "AutomapperPractice",
-        "projectPath": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\AutomapperPractice\\AutomapperPractice\\AutomapperPractice.csproj",
+        "projectPath": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\AutomapperPractice.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\AutomapperPractice\\AutomapperPractice\\obj\\",
+        "outputPath": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\Learning Asp.net\\AutomapperPractice\\AutomapperPractice\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -52,9 +52,27 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[14.0.0, )"
+            },
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
               "version": "[10.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[10.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[10.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[10.0.10, )"
             }
           },
           "imports": [
